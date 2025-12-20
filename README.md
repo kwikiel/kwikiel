@@ -32,6 +32,7 @@ Python · PyTorch · YOLO · CoreML · LangChain · RAG architectures · Vector 
 ## Background
 
 2+ years delivering ML systems in production. Previous experience at PwC and P&G. CS student at PJATK (paused for professional work).
+10+ years of Python SWE 
 
 ---
 
