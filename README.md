@@ -1,53 +1,40 @@
-# Kacper Wikieł  
-**AI/ML Consultant**  
+# Kacper Wikieł
 
-Warsaw, Mazowieckie, Poland  
+**AI/ML Contractor** · Warsaw, Poland  
+[k.wikiel@gmail.com](mailto:k.wikiel@gmail.com) · [codesota.com](https://codesota.com)
+
+---
+
+I build production ML systems for industrial and financial clients. My work spans computer vision for critical infrastructure, compliance automation for fintech, and recommendation engines.
+
+**What I deliver:**
+
+- **Industrial Computer Vision** — Detection systems for pipeline inspection and NDT applications. YOLO-based models processing ultrasonic data at scale.
+- **Compliance & RegTech** — Adverse media screening, PEP detection, and 6AMLD-compliant solutions. RAG pipelines for document analysis and risk assessment.
+- **Recommendation Systems** — Collaborative filtering and content-based engines for consumer products.
+
+---
+
+## Current Work
+
+**[CodeSOTA](https://codesota.com)** — ML benchmark tracking platform. Compare OCR models and other ML systems against standardized datasets. Built to cut through vendor noise with reproducible metrics.
+
+**Contract Engagements** — I currently maintain long-term contracts with clients in energy infrastructure, fintech compliance, and entertainment tech. Typical engagement: 10-15k PLN/month retainer for ongoing ML system development and maintenance.
+
+---
+
+## Technical Stack
+
+Python · PyTorch · YOLO · CoreML · LangChain · RAG architectures · Vector databases · FastAPI
+
+---
+
+## Background
+
+2+ years delivering ML systems in production. Previous experience at PwC and P&G. CS student at PJATK (paused for professional work).
+
+---
+
+**Looking for:** Complex ML problems in computer vision, compliance automation, or search/recommendations. I work best as a long-term technical partner rather than one-off projects.
 
 📧 [k.wikiel@gmail.com](mailto:k.wikiel@gmail.com)
-
----
-
-## 👨‍💻 About Me
-
-I am a **consultant specializing in AI/ML**, with a focus on **LLM technologies**, **Python**, and **web development**. I help companies and projects integrate advanced machine learning models and leverage the power of large language models for real-world applications.
-
-My core interests and expertise include:  
-- **LLama Index / Langchain**: Building **RAG (Retrieval-Augmented Generation)** based applications for knowledge retrieval.  
-- **Open Interpreter**: Enabling **LLMs** to interact with shell environments and perform autonomous tasks.  
-- **Data Analysis & Anomaly Detection**: Applying machine learning for efficient data analysis and outlier detection.
-
----
-
-## 💡 Projects
-
-### 🔹 [Code Sota]
-A Python-based tool for transcribing **MP3 and audio to text**, including **text summarization** to provide concise overviews of audio files.
-
-<img width="683" alt="summary" src="https://github.com/user-attachments/assets/a2fbfc69-57b1-4819-bd91-3e32bf411034">
-
-
----
-
-### Do you want to have an image inside your console log? I've created a rendering engine for that 
-<img width="672" alt="rendering" src="https://github.com/user-attachments/assets/8fb782a7-d4d4-4221-82e7-fbd3a155e59c">
-
-
- **International Young Physicists’ Tournament (IYPT)** 2012.
-
----
-
-## 🔗 Work-related GitHub Repositories
-
-This section highlights the repositories related to my work as an **AI/ML Consultant**, focusing on **LLM-based projects**, **Python** development, and **web technologies**.
-
-- [Repo 1: AI/ML Solution](#)
-- [Repo 2: LLM-based Application](#)
-
----
-
-## 🔗 Open Source & Personal Projects
-
-Below are personal projects and contributions to open-source communities, showcasing my passion for **Python** and **web development** beyond my professional engagements.
-
-- [Repo 3: Python Project](#)
-- [Repo 4: Web Application](#)
