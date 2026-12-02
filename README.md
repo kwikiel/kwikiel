@@ -2,7 +2,7 @@
 
 I lead language model research at [Fabryka AI](https://huggingface.co/SlayerLab) and founded [CodeSOTA](https://codesota.com), a platform for comparing and selecting AI models. My research focuses on how training data and continued pretraining change what small language models can do.
 
-[Lab releases](https://huggingface.co/SlayerLab) · [CodeSOTA](https://codesota.com) · [Email](mailto:k.wikiel@gmail.com)
+[Research note: Slayer1B checkpoint trade-offs](research/slayer1b-checkpoint-tradeoffs.md) · [Lab releases](https://huggingface.co/SlayerLab) · [CodeSOTA](https://codesota.com) · [Email](mailto:k.wikiel@gmail.com)
 
 ## Leading research at Fabryka AI
 
@@ -20,7 +20,7 @@ In the Fabryka AI team release, we continued pretraining a Polish–English 1B m
 
 HumanEval rose from 0 to 18 of 164 tasks solved and MBPP from 0 to 47 of 257. Between updates 9,530 and 21,450, BoolQ fell from 68.53% to 64.68% and normalized HellaSwag accuracy from 55.64% to 54.34%. Both declines were significant in the paired tests after Holm correction reported by the team. The horizontal axis shows checkpoint order.
 
-[Source results table](https://huggingface.co/SlayerLab/Slayer1B-1.10/blob/66484bd845ec8a95f1c9735c14e6341248c06768/README.md#results) · [Technical report](https://huggingface.co/SlayerLab/Slayer1B-1.10) · [Checkpoints](https://huggingface.co/SlayerLab/Slayer1B-1.10-checkpoints) · [Evaluation history](https://huggingface.co/spaces/SlayerLab/Slayer1B)
+[Research note](research/slayer1b-checkpoint-tradeoffs.md) · [Source results table](https://huggingface.co/SlayerLab/Slayer1B-1.10/blob/66484bd845ec8a95f1c9735c14e6341248c06768/README.md#results) · [Technical report](https://huggingface.co/SlayerLab/Slayer1B-1.10) · [Checkpoints](https://huggingface.co/SlayerLab/Slayer1B-1.10-checkpoints) · [Evaluation history](https://huggingface.co/spaces/SlayerLab/Slayer1B)
 
 ### Slayer149 · Growing and evaluating a 149M language model
 
