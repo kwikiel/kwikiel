@@ -8,7 +8,9 @@ The team compared the 1.09 baseline at update 95,000 with two checkpoints from c
 
 ## Results
 
-![Coding and multiple-choice results at three checkpoints](../figures/slayer1b-checkpoints.png)
+![Pass rates on HumanEval and MBPP and accuracy on BoolQ and HellaSwag at the parent and all 20 evaluated 1.10 checkpoints](../figures/slayer1b-checkpoints.png)
+
+The figure covers every measured checkpoint. The table gives task counts and accuracies at the three points used for the phase comparison. [Figure data and reproduction](slayer1b-figures.md)
 
 | Benchmark | Metric | Baseline | Update 9,530 | Update 21,450 | Final minus update 9,530 |
 | --- | --- | ---: | ---: | ---: | ---: |
