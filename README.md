@@ -16,13 +16,21 @@ I lead teams of 10+ people at Fabryka AI, including the data and benchmarking te
 
 In the Fabryka AI team release, we continued pretraining a Polish–English 1B model from Slayer1B 1.09. The 1.10 release compares the starting and final checkpoints on the same questions and documents where gains in code generation came alongside regressions on other tasks. Intermediate checkpoints make it possible to inspect how those trade-offs developed during training.
 
-[Technical report](https://huggingface.co/SlayerLab/Slayer1B-1.10) · [Checkpoints](https://huggingface.co/SlayerLab/Slayer1B-1.10-checkpoints) · [Evaluation history](https://huggingface.co/spaces/SlayerLab/Slayer1B)
+![Two plots showing coding tasks solved increasing and BoolQ and normalized HellaSwag accuracy across three checkpoints.](figures/slayer1b-checkpoints.png)
+
+HumanEval rose from 0 to 18 of 164 tasks solved and MBPP from 0 to 47 of 257. Between updates 9,530 and 21,450, BoolQ fell from 68.53% to 64.68% and normalized HellaSwag accuracy from 55.64% to 54.34%. Both declines were significant in the paired tests after Holm correction reported by the team. The horizontal axis shows checkpoint order.
+
+[Source results table](https://huggingface.co/SlayerLab/Slayer1B-1.10/blob/66484bd845ec8a95f1c9735c14e6341248c06768/README.md#results) · [Technical report](https://huggingface.co/SlayerLab/Slayer1B-1.10) · [Checkpoints](https://huggingface.co/SlayerLab/Slayer1B-1.10-checkpoints) · [Evaluation history](https://huggingface.co/spaces/SlayerLab/Slayer1B)
 
 ### Slayer149 · Growing and evaluating a 149M language model
 
 We expanded a 122.8M GoLLeM-v5 checkpoint to 149M parameters and continued pretraining on 20B additional tokens. The release includes weights, a PyTorch loader, training metrics and evaluation code with pinned dataset revisions.
 
-[Model card, weights and evaluation code](https://huggingface.co/SlayerLab/Slayer149)
+![Slayer149 logged training loss and its 101-point rolling mean by additional training tokens.](figures/slayer149-loss.png)
+
+The curve shows training loss from the released log, with a centered mean over 101 logged points. Held-out evaluation is reported in the model card.
+
+[Source training log](https://huggingface.co/SlayerLab/Slayer149/blob/7857dd28ec052cd943edcdc1f9e35f7b21dc4f3e/training_metrics.jsonl) · [Model card, weights and evaluation code](https://huggingface.co/SlayerLab/Slayer149)
 
 ## Hands-on research and engineering
 
