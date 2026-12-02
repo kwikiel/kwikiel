@@ -6,7 +6,7 @@ I lead [SlayerLab](https://huggingface.co/SlayerLab), the language model researc
 
 ## Leading SlayerLab
 
-I coordinate contributors working on model training, dataset curation and evaluation. I work across those groups to define experiments, review evidence and bring models, datasets and evaluations together into public releases. The lab publishes intermediate checkpoints and evaluation histories so others can examine how results evolved during training.
+I lead teams of 10+ people at SlayerLab, including the data and benchmarking teams. I set research priorities, coordinate contributors, review experimental evidence and bring training, data and evaluation work together into public releases. The lab publishes intermediate checkpoints and evaluation histories so others can examine how results evolved during training.
 
 [Model and checkpoint catalogue](https://huggingface.co/SlayerLab/models) · [Dataset catalogue](https://huggingface.co/SlayerLab/datasets) · [Slayer1B evaluation history](https://huggingface.co/spaces/SlayerLab/Slayer1B)
 
@@ -24,16 +24,22 @@ We expanded a 122.8M GoLLeM-v5 checkpoint to 149M parameters and continued pretr
 
 [Model card, weights and evaluation code](https://huggingface.co/SlayerLab/Slayer149)
 
-### Polish DynaWord · Corpus curation and provenance
+## Hands-on research and engineering
 
-I maintain a Polish-language training corpus with per-record source and license metadata. The v0.2.6 release contains 3.1M documents and 6.65B tokens. My work covers source and license review, corpus curation, validation and reproducible releases.
+### Polish DynaWord · Corpus maintainer and paper co-author
 
-[Dataset and build workflow](https://huggingface.co/datasets/SlayerLab/polish-dynaword)
+I maintain the Polish DynaWord training corpus, with hands-on work in source and license review, corpus curation, validation and reproducible releases. I co-author the accompanying manuscript with the dataset team. The public v0.2.6 release contains 3.1M documents and 6.65B tokens.
+
+[Dataset, build workflow and contributor credits](https://huggingface.co/datasets/SlayerLab/polish-dynaword)
+
+### ZusWaveBench · Benchmark design and implementation
+
+I built a benchmark for Polish administrative, tax and e-government cases. The public repository includes the dataset, design notes, runner and scoring code.
+
+[ZusWaveBench](https://github.com/kwikiel/ZusWaveBench)
 
 ## Building CodeSOTA
 
 I founded CodeSOTA to help practitioners choose models for specific tasks. The platform publishes comparisons for work such as OCR and document understanding and offers a routing layer for document, speech and coding tasks.
 
 [CodeSOTA](https://codesota.com)
-
-I also built [ZusWaveBench](https://github.com/kwikiel/ZusWaveBench), a benchmark for Polish administrative, tax and e-government cases. It includes a dataset, design notes, a runner and scoring code.
