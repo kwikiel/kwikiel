@@ -1,8 +1,8 @@
 # Kacper Wikieł
 
-I work on language model training, data and evaluation at [Fabryka AI](https://huggingface.co/SlayerLab). My focus is on small language models and on measuring how changes to data and training affect model behavior.
+I lead [SlayerLab](https://huggingface.co/SlayerLab), the language model research lab at Fabryka AI. We build small language models, curate training corpora and publish checkpoints and evaluations so others can inspect what changed during training. My work spans model training, dataset releases and benchmark design.
 
-[Hugging Face](https://huggingface.co/kacperwikiel) · [CodeSOTA](https://codesota.com) · [Email](mailto:k.wikiel@gmail.com)
+[SlayerLab on Hugging Face](https://huggingface.co/SlayerLab) · [CodeSOTA](https://codesota.com) · [Email](mailto:k.wikiel@gmail.com)
 
 ## Selected research
 
@@ -20,7 +20,7 @@ We expanded a 122.8M GoLLeM-v5 checkpoint to 149M parameters and continued pretr
 
 ### Polish DynaWord · Corpus curation and provenance
 
-I maintain a Polish-language training corpus with per-record source and license metadata. My work covers source and license review, corpus curation, validation and reproducible releases.
+I maintain a Polish-language training corpus with per-record source and license metadata. The v0.2.6 release contains 3.1M documents and 6.65B tokens. My work covers source and license review, corpus curation, validation and reproducible releases.
 
 [Dataset and build workflow](https://huggingface.co/datasets/SlayerLab/polish-dynaword)
 
