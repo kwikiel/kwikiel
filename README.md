@@ -1,12 +1,12 @@
 # Kacper Wikieł
 
-I lead [SlayerLab](https://huggingface.co/SlayerLab), the language model research lab at Fabryka AI, and founded [CodeSOTA](https://codesota.com), a platform for comparing and selecting AI models. My research focuses on how training data and continued pretraining change what small language models can do.
+I lead language model research at [Fabryka AI](https://huggingface.co/SlayerLab) and founded [CodeSOTA](https://codesota.com), a platform for comparing and selecting AI models. My research focuses on how training data and continued pretraining change what small language models can do.
 
 [Lab releases](https://huggingface.co/SlayerLab) · [CodeSOTA](https://codesota.com) · [Email](mailto:k.wikiel@gmail.com)
 
-## Leading SlayerLab
+## Leading research at Fabryka AI
 
-I lead teams of 10+ people at SlayerLab, including the data and benchmarking teams. I set research priorities, coordinate contributors, review experimental evidence and bring training, data and evaluation work together into public releases. The lab publishes intermediate checkpoints and evaluation histories so others can examine how results evolved during training.
+I lead teams of 10+ people at Fabryka AI, including the data and benchmarking teams. I set research priorities, coordinate contributors, review experimental evidence and bring training, data and evaluation work together into public releases. The lab publishes intermediate checkpoints and evaluation histories so others can examine how results evolved during training.
 
 [Model and checkpoint catalogue](https://huggingface.co/SlayerLab/models) · [Dataset catalogue](https://huggingface.co/SlayerLab/datasets) · [Slayer1B evaluation history](https://huggingface.co/spaces/SlayerLab/Slayer1B)
 
@@ -14,7 +14,7 @@ I lead teams of 10+ people at SlayerLab, including the data and benchmarking tea
 
 ### Slayer1B · Continued pretraining and checkpoint evaluation
 
-In the SlayerLab team release, we continued pretraining a Polish–English 1B model from Slayer1B 1.09. The 1.10 release compares the starting and final checkpoints on the same questions and documents where gains in code generation came alongside regressions on other tasks. Intermediate checkpoints make it possible to inspect how those trade-offs developed during training.
+In the Fabryka AI team release, we continued pretraining a Polish–English 1B model from Slayer1B 1.09. The 1.10 release compares the starting and final checkpoints on the same questions and documents where gains in code generation came alongside regressions on other tasks. Intermediate checkpoints make it possible to inspect how those trade-offs developed during training.
 
 [Technical report](https://huggingface.co/SlayerLab/Slayer1B-1.10) · [Checkpoints](https://huggingface.co/SlayerLab/Slayer1B-1.10-checkpoints) · [Evaluation history](https://huggingface.co/spaces/SlayerLab/Slayer1B)
 
